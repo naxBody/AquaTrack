@@ -1,0 +1,23 @@
+{
+  "name": "bottled-water-control",
+  "version": "1.0.0",
+  "description": "System for controlling the production of bottled water",
+  "main": "index.js",
+  "scripts": {
+    "dev": "php -S localhost:8000 -t public/",
+    "start": "php -S localhost:8000 -t public/",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "php",
+    "water",
+    "control",
+    "production",
+    "management"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
